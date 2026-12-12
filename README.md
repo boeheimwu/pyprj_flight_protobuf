@@ -21,6 +21,11 @@
 | Dormy Inn上野御徒町        | [link](https://www.jalan.net/yad373656) |
 | SUPER HOTEL錦糸町駅前(Z13) |[link](https://www.jalan.net/yad392249) |
 
+# 神奈川住宿
+| 飯店            | Jalan  |  
+|----------------|------|
+| COMENTO 横浜関内 |[link](https://www.jalan.net/yad391270) |
+
 # 福岡住宿
 | 飯店            | Jalan  |  
 |----------------|------|
